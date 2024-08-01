@@ -9,5 +9,5 @@ Welcome to the 16-farmbot wiki!
 <li><a href="#">Settings/toggles</a></li>
 <li><a href="#">Tutorials</a></li>
 <li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Other-commands">Other commands</a></li>
-<li><a href="#">FAQ</a></li>
+<li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/FAQ">FAQ</a></li>
 </ul>
