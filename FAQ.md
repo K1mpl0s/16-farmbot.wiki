@@ -17,4 +17,13 @@
 <p>we made this bot to be able to farm 777 medals during the period LR Prime goku released.<br>there's over 500+ Areas & doing them by hand whether on a new account or not can be time consuming.<br>not to mention the stages for each Area which is over 4,200k+</p>
 <br>
 <b>What are your intentions going forward?</b>
-<p>as a team we strive to deliver a project that complies with the game's rules.<br>if the company decides we need to make a change or shut down then we will follow.<br>we have no intentions of adding features that may give an advantage over other players or harm the game in anyway.<br>the project simply assists players in clearing PVE related content.<br>we believe that giving players such a tool keeps them playing which is healthy for the game & its playerbase.</p>
+<p>we believe in complying with the game's rules, we won't add features that give advantage or harm the game.<br>the project simply assists players in clearing PVE related content.<br>we believe this keeps them playing which is healthy for the game & its playerbase.</p>
+<br>
+<b>What does Safemode do?</b>
+<p>safemode is a setting we'll be continuously working on.<br>- creates a team like a player<br>- it traverses the map like a player<br>- defeats bosses like a player<br>- and more to come.</p>
+<br>
+<b>What is "Greatest warrior" boards & why can't i bot without it?</b>
+<p>as of Ver. Z dokkan introduced missions that force new players to complete to unlock more of the game.<br>- Board 0: DB story, growth events<br>- Board 1: story events<br>- Board 2: <br>- Board 3: challenge events, quests, world tournament<br>- Board 4: EZAs<br>- Board 5: Portal of memories, pettan<br>additionally we require any account under rank 250 to complete these missions.<br>(some events e.g. "Surpassing All" may not be available to complete board 4)</p>
+<br>
+<b>What is ratelimit?</b>
+<p>Global devs added a new security measure before 9th anni.<br>this measure ensures players are clearing stages a certain time.<br>if they aren't they either get ratelimited (lasts an hour on IP)<br>otherwise they get shadow banned (lasts up to 24h on their account)</p>
