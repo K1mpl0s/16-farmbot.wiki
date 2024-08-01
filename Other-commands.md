@@ -10,22 +10,6 @@
 <br>
 <code>stam</code>
 <br>
-<b>view your box</b>
-<br>
-<code>box</code>
-<br>
-<b>sell cards</b>
-<br>
-<code>sell</code>
-<br>
-<b>baba cards</b>
-<br>
-<code>baba</code>
-<br>
-<b>increase box capacity by 5 (-1 stone)</b>
-<br>
-<code>capacity</code>
-<br>
 <b>view your items & their IDs</b>
 <br>
 <code>items</code>
@@ -42,10 +26,6 @@
 <br>
 <code>toggle</code>
 <br>
-<b>summon on banners</b>
-<br>
-<code>summon</code>
-<br>
 <b>set account name</b>
 <br>
 <code>name</code>
@@ -57,10 +37,6 @@
 <b>send or accept friend request</b>
 <br>
 <code>friends</code>
-<br>
-<b>view card links</b>
-<br>
-<code>links</code>
 <br>
 <b>print out list of specific IDs ingame</b>
 <br>
@@ -77,10 +53,6 @@
 <b>view stage clear records</b>
 <br>
 <code>records</code>
-<br>
-<b>view a cards awaken evolution</b>
-<br>
-<code>awakenings</code>
 <br>
 <b>print a message during a Custom command</b>
 <br>
