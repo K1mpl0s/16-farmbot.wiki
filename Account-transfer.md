@@ -26,3 +26,7 @@
 <br>
 <code>recover \<gb/jp\> \<ios/android\> \<identifier\></code>
 <br>
+<b>create summary of save files (generates HTML)</b>
+<br>
+<code>summary</code>
+<br>
