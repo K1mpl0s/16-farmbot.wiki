@@ -1,14 +1,14 @@
 <b>creating account</b>
 <br>
-<code>new</code>
+<code>new \<gb/jp\> \<ios/android\></code>
 <br>
 <b>rerolling</b>
 <br>
-<code>reroll</code>
+<code>reroll \<gb/jp\> \<ios/android\> \<count\></code>
 <br>
 <b>add from transfer code</b>
 <br>
-<code>add</code>
+<code>add \<gb/jp\> \<ID\> \<transfer code\></code>
 <br>
 <b>linking from google/facebook</b>
 <br>
@@ -16,7 +16,7 @@
 <br>
 <b>loading from save file</b>
 <br>
-<code>load</code>
+<code>load \<save file name\></code>
 <br>
 <b>convert save files from other bots</b>
 <br>
@@ -24,5 +24,5 @@
 <br>
 <b>recover with identifier</b>
 <br>
-<code>recover</code>
+<code>recover \<gb/jp\> \<ios/android\> \<identifier\></code>
 <br>
