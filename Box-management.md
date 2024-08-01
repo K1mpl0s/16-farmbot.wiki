@@ -26,6 +26,18 @@
 <br>
 <code>baba quick</code>
 <br>
+<b>view your team(s)</b>
+<br>
+<code>team list</code>
+<br>
+<b>set your current team</b>
+<br>
+<code>team set \<deck number\></code>
+<br>
+<b>build a team (as selected deck)</b>
+<br>
+<code>team build \<card UID,UID,UID... / mono / rain / cat / link / class / cost / rarity / find\></code>
+<br>
 <b>summon on banners (single/multi)</b>
 <br>
 <code>summon \<banner ID\> \<S/M\></code>
@@ -42,3 +54,30 @@
 <br>
 <code>lvlink \<card UID\> \<link ID\></code>
 <br>
+<b>train card</b>
+<br>
+<code>train \<card UID\> \<dupe UID,UID,UID...\> \<location ID\> \<auto / item IDxAmount,IDxAmount,IDxAmount...\></code>
+<br>
+<b>awaken card</b>
+<br>
+<code>awaken \<card UID\></code>
+<br>
+<b>reverse awaken card</b>
+<br>
+<code>reverse \<card UID\></code>
+<br>
+<b>unlock card's potential nodes (bottom left, top left, bottom left, top right)</b>
+<br>
+<code>potential dupes \<card UID\></code>
+<br>
+<b>unlock card's potential orbs</b>
+<br>
+<code>potential orbs \<card UID\></code>
+<br>
+<b>set card's equipment slot</b>
+<br>
+<code>equip \<card UID\> \<item ID\> \<slot\></code>
+<br>
+<b>farm SA, levels, awakening, potential for specific card</b>
+<br>
+<code>upgrade \<card UID\></code>
