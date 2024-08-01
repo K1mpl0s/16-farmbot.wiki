@@ -1,10 +1,10 @@
 Welcome to the Wiki of the Dokkanbattle Farmbot!
 <br>
-<a href="https://discord.com/dbzdokkanbattle">Discord</a>
+<a href="https://discord.gg/dbzdokkanbattle">Discord</a>
 <br>
-<a href="https://discord.com/nrjvK2J">Discord (backup link)</a>
+<a href="https://discord.gg/nrjvK2J">Discord (backup link)</a>
 <br>
-<a href="https://discord.com/dG6PXuCcsv">Discord (backup link 2)</a>
+<a href="https://discord.gg/dG6PXuCcsv">Discord (backup link 2)</a>
 <br>
 <br>
 <b>Table of contents</b>
