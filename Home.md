@@ -11,7 +11,7 @@ Welcome to the Wiki of the Dokkanbattle Farmbot!
 <ul>
 <li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Account-transfer">Account transfer</a></li>
 <li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Content-clearing">Content clearing</a></li>
-<li><a href="#">Farming</a></li>
+<li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Farming">Farming</a></li>
 <li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Box-management">Card/Box management</a></li>
 <li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Account-management">Account management</a></li>
 <li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Settings-Toggles">Settings/toggles</a></li>
