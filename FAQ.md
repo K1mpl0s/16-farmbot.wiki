@@ -8,3 +8,4 @@
 <li>regarding recovery</li>
 <p>other bots have outdated data when you clear stages.<br>game support can see this & recovery was denied if you lost your account.<br>we ensure data is up-to-date before we let people bot new versions.</p>
 </ul>
+<p>botting has risks but <b>no one has been ban for general use.</b></p>
