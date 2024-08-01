@@ -1,0 +1,28 @@
+<b>creating account</b>
+<br>
+<code>new</code>
+<br>
+<b>rerolling</b>
+<br>
+<code>reroll</code>
+<br>
+<b>add from transfer code</b>
+<br>
+<code>add</code>
+<br>
+<b>linking from google/facebook</b>
+<br>
+<code>link</code>
+<br>
+<b>loading from save file</b>
+<br>
+<code>load</code>
+<br>
+<b>convert save files from other bots</b>
+<br>
+<code>convert</code>
+<br>
+<b>recover with identifier</b>
+<br>
+<code>recover</code>
+<br>
