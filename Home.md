@@ -1,4 +1,4 @@
-Welcome to the 16-farmbot wiki!
+Welcome to the Wiki of the Dokkanbattle Farmbot!
 <br>
 <br>
 <b>Table of contents</b>
