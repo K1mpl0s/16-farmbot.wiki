@@ -1,1 +1,13 @@
 Welcome to the 16-farmbot wiki!
+<br>
+<br>
+<b>Table of contents</b>
+<ul>
+<li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Account-transfer">Account transfer</a></li>
+<li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Content-clearing">Content clearing</a></li>
+<li><a href="#">Farming</a></li>
+<li><a href="#">Settings/toggles</a></li>
+<li><a href="#">Tutorials</a></li>
+<li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Other-commands">Other commands</a></li>
+<li><a href="#">FAQ</a></li>
+</ul>
