@@ -36,7 +36,7 @@
 <br>
 <b>build a team (as selected deck)</b>
 <br>
-<code>team build \<card UID,UID,UID... / mono / rain / cat / link / class / cost / rarity / find\></code>
+<code>team build \<card UID,UID,UID...\></code>
 <br>
 <b>summon on banners (single/multi)</b>
 <br>
