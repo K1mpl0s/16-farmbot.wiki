@@ -88,10 +88,6 @@
 <code>farm fpkais</code>
 <br>
 <br>
-<b>farm SA, levels, awakening, potential for specific card</b>
-<br>
-<code>upgrade \<card UID\></code>
-<br>
 <b>farm Free-to-play cards to max</b>
 <br>
 <code>f2p \<card ID\></code>
