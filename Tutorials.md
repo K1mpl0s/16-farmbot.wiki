@@ -14,3 +14,6 @@
 <br>
 <b>How to get Card category IDs?</b>
 <p>you can list out all category IDs in the game with the <code>list cats</code> command.</p>
+<br>
+<b>How to clear Super EZA?</b>
+<p>Super EZA is actually just a new level to regular EZA's.<br>you can find a list of active EZAs using <code>eza list</code> (this also works with keys)<br>find the EZA you want that's highlighted as [SUPER]<br>to run the Super level use <code>eza level {EZA ID} 1 5</code> (1: level, 5: run times)<br>(ensure you have the right team otherwise you won't get the medals from the 5 run missions)</p>
