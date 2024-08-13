@@ -1,83 +1,83 @@
-<b>view your box</b>
+<b id="#box">view your box <a href="#box" title="Link to section">🔗</a></b>
 <br>
 <code>box</code>
 <br>
-<b>view your item cards</b>
+<b id="#boxitems">view your item cards <a href="#boxitems" title="Link to section">🔗</a></b>
 <br>
 <code>box items</code>
 <br>
-<b>increase box capacity by 5 (-1 stone)</b>
+<b id="#capacity">increase box capacity by 5 (-1 stone) <a href="#capacity" title="Link to section">🔗</a></b>
 <br>
 <code>capacity</code>
 <br>
-<b>sell specific card</b>
+<b id="#sell">sell specific card <a href="#sell" title="Link to section">🔗</a></b>
 <br>
 <code>sell \<card UID\> / \<UID,UID,UID...\></code>
 <br>
-<b>sell specific item card</b>
+<b id="#sellitem">sell specific item card <a href="#sellitem" title="Link to section">🔗</a></b>
 <br>
 <code>sell \<card ID\> \<amount\></code>
 <br>
-<b>sell all N/R cards</b>
+<b id="#sellquick">sell all N/R cards <a href="#sellquick" title="Link to section">🔗</a></b>
 <br>
 <code>sell quick</code>
 <br>
-<b>exchange all SR cards</b>
+<b id="#babaquick">exchange all SR cards <a href="#babaquick" title="Link to section">🔗</a></b>
 <br>
 <code>baba quick</code>
 <br>
-<b>view your team(s)</b>
+<b id="#teamlist">view your team(s) <a href="#teamlist" title="Link to section">🔗</a></b>
 <br>
 <code>team list</code>
 <br>
-<b>set your current team</b>
+<b id="#teamset">set your current team <a href="#teamset" title="Link to section">🔗</a></b>
 <br>
 <code>team set \<deck number\></code>
 <br>
-<b>build a team (as selected deck)</b>
+<b id="#teambuild">build a team (as selected deck) <a href="#teambuild" title="Link to section">🔗</a></b>
 <br>
 <code>team build \<card UID,UID,UID...\></code>
 <br>
-<b>summon on banners (single/multi)</b>
+<b id="#summon">summon on banners (single/multi) <a href="#summon" title="Link to section">🔗</a></b>
 <br>
 <code>summon \<banner ID\> \<S/M\></code>
 <br>
-<b>view card's link levels & IDs</b>
+<b id="#links">view card's link levels & IDs <a href="#links" title="Link to section">🔗</a></b>
 <br>
 <code>links \<card UID\></code>
 <br>
-<b>view card's awakening evolution</b>
+<b id="#awakenings">view card's awakening evolution <a href="#awakenings" title="Link to section">🔗</a></b>
 <br>
 <code>awakenings \<card UID\></code>
 <br>
-<b>level up link</b>
+<b id="#lvlink">level up link <a href="#lvlink" title="Link to section">🔗</a></b>
 <br>
 <code>lvlink \<card UID\> \<link ID\></code>
 <br>
-<b>train card</b>
+<b id="#train">train card <a href="#train" title="Link to section">🔗</a></b>
 <br>
 <code>train \<card UID\> \<dupe UID,UID,UID...\> \<location ID\> \<auto / item IDxAmount,IDxAmount,IDxAmount...\></code>
 <br>
-<b>awaken card</b>
+<b id="#awaken">awaken card <a href="#awaken" title="Link to section">🔗</a></b>
 <br>
 <code>awaken \<card UID\></code>
 <br>
-<b>reverse awaken card</b>
+<b id="#reverse">reverse awaken card <a href="#reverse" title="Link to section">🔗</a></b>
 <br>
 <code>reverse \<card UID\></code>
 <br>
-<b>unlock card's potential nodes (bottom left, top left, bottom left, top right)</b>
+<b id="#potentialdupes">unlock card's potential nodes (bottom left, top left, bottom left, top right) <a href="#potentialdupes" title="Link to section">🔗</a></b>
 <br>
 <code>potential dupes \<card UID\></code>
 <br>
-<b>unlock card's potential orbs</b>
+<b id="#potentialorbs">unlock card's potential orbs <a href="#potentialorbs" title="Link to section">🔗</a></b>
 <br>
 <code>potential orbs \<card UID\></code>
 <br>
-<b>set card's equipment slot</b>
+<b id="#equip">set card's equipment slot <a href="#equip" title="Link to section">🔗</a></b>
 <br>
 <code>equip \<card UID\> \<item ID\> \<slot\></code>
 <br>
-<b>farm SA, levels, awakening, potential for specific card</b>
+<b id="#upgrade">farm SA, levels, awakening, potential for specific card <a href="#upgrade" title="Link to section">🔗</a></b>
 <br>
 <code>upgrade \<card UID\></code>
