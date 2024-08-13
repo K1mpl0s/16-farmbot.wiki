@@ -1,19 +1,19 @@
-<b id="toggle">various bot settings <a href="#toggle" title="Link to section">🔗</a></b>
+<div id="toggle"><b>various bot settings <a href="#toggle" title="Link to section">🔗</a></b></div>
 <br>
 <code>toggle</code>
 <br>
-<b id="news">view ingame news <a href="#news" title="Link to section">🔗</a></b>
+<div id="news"><b>view ingame news <a href="#news" title="Link to section">🔗</a></b></div>
 <br>
 <code>news</code>
 <br>
-<b id="list">print out list of specific IDs ingame <a href="#list" title="Link to section">🔗</a></b>
+<div id="list"><b>print out list of specific IDs ingame <a href="#list" title="Link to section">🔗</a></b></div>
 <br>
 <code>list</code>
 <br>
-<b id="db">print out list of IDs in database <a href="#db" title="Link to section">🔗</a></b>
+<div id="db"><b>print out list of IDs in database <a href="#db" title="Link to section">🔗</a></b></div>
 <br>
 <code>db</code>
 <br>
-<b id="message">print a message during a Custom command <a href="#message" title="Link to section">🔗</a></b>
+<div id="message"><b>print a message during a Custom command <a href="#message" title="Link to section">🔗</a></b></div>
 <br>
 <code>message</code>

@@ -1,55 +1,55 @@
-<b id="info">Account information <a href="#info" title="Link to section">🔗</a></b>
+<div id="info"><b>Account information <a href="#info" title="Link to section">🔗</a></b></div>
 <br>
 <code>info</code>
 <br>
-<b id="gift">accept gifts & missions <a href="#gift" title="Link to section">🔗</a></b>
+<div id="gift"><b>accept gifts & missions <a href="#gift" title="Link to section">🔗</a></b></div>
 <br>
 <code>gift</code>
 <br>
-<b id="stam">refill stamina <a href="#stam" title="Link to section">🔗</a></b>
+<div id="stam"><b>refill stamina <a href="#stam" title="Link to section">🔗</a></b></div>
 <br>
 <code>stam</code>
 <br>
-<b id="items">view your items & their IDs <a href="#items" title="Link to section">🔗</a></b>
+<div id="items"><b>view your items & their IDs <a href="#items" title="Link to section">🔗</a></b></div>
 <br>
 <code>items</code>
 <br>
-<b id="medals">view your medals & their IDs <a href="#medals" title="Link to section">🔗</a></b>
+<div id="medals"><b>view your medals & their IDs <a href="#medals" title="Link to section">🔗</a></b></div>
 <br>
 <code>medals</code>
 <br>
-<b id="refresh">refresh current login session <a href="#refresh" title="Link to section">🔗</a></b>
+<div id="refresh"><b>refresh current login session <a href="#refresh" title="Link to section">🔗</a></b></div>
 <br>
 <code>refresh</code>
 <br>
-<b id="name">set account name <a href="#name" title="Link to section">🔗</a></b>
+<div id="name"><b>set account name <a href="#name" title="Link to section">🔗</a></b></div>
 <br>
-<code>name \<new name\></code>
+<code>name {new name}</code>
 <br>
-<b id="friendslist">list your friends + pending requests <a href="#friendslist" title="Link to section">🔗</a></b>
+<div id="friendslist"><b>list your friends + pending requests <a href="#friendslist" title="Link to section">🔗</a></b></div>
 <br>
 <code>friends list</code>
 <br>
-<b id="friendsaccept">accept pending friend request <a href="#friendsaccept" title="Link to section">🔗</a></b>
+<div id="friendsaccept"><b>accept pending friend request <a href="#friendsaccept" title="Link to section">🔗</a></b></div>
 <br>
-<code>friends accept \<user ID\></code>
+<code>friends accept {user ID}</code>
 <br>
-<b id="friendssearch">search user by ID <a href="#friendssearch" title="Link to section">🔗</a></b>
+<div id="friendssearch"><b>search user by ID <a href="#friendssearch" title="Link to section">🔗</a></b></div>
 <br>
-<code>friends search \<user ID\></code>
+<code>friends search {user ID}</code>
 <br>
-<b id="friendsrequest">send a pending friend request <a href="#friendsrequest" title="Link to section">🔗</a></b>
+<div id="friendsrequest"><b>send a pending friend request <a href="#friendsrequest" title="Link to section">🔗</a></b></div>
 <br>
-<code>friends request \<user ID\></code>
+<code>friends request {user ID}</code>
 <br>
-<b id="wallpaper">set your wallpaper <a href="#wallpaper" title="Link to section">🔗</a></b>
+<div id="wallpaper"><b>set your wallpaper <a href="#wallpaper" title="Link to section">🔗</a></b></div>
 <br>
-<code>wallpaper set \<wallpaper ID\></code>
+<code>wallpaper set {wallpaper ID}</code>
 <br>
-<b id="recordsstage">view your stage's clear records <a href="#recordsstage" title="Link to section">🔗</a></b>
+<div id="recordsstage"><b>view your stage's clear records <a href="#recordsstage" title="Link to section">🔗</a></b></div>
 <br>
-<code>records stage \<stage ID\> \<difficulty ID\></code>
+<code>records stage {stage ID} {difficulty ID}</code>
 <br>
-<b id="recordseza">view your EZA's clear records <a href="#recordseza" title="Link to section">🔗</a></b>
+<div id="recordseza"><b>view your EZA's clear records <a href="#recordseza" title="Link to section">🔗</a></b></div>
 <br>
-<code>records eza \<eza ID\></code>
+<code>records eza {eza ID}</code>
