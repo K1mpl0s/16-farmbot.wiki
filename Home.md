@@ -7,7 +7,7 @@ Welcome to the Wiki of the Dokkanbattle Farmbot!
 <a href="https://discord.gg/dG6PXuCcsv">Discord (backup link 2)</a>
 <br>
 <br>
-<div id="toc"><b>Table of contents <a href="#toc" title="Link to section">🔗</a></b></div>
+<h4 id="toc">Table of contents <a href="#toc" title="Link to section">🔗</a></h4>
 <ul>
 <li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Account-transfer">Account transfer</a></li>
 <li><a href="https://github.com/K1mpl0s/16-farmbot/wiki/Content-clearing">Content clearing</a></li>

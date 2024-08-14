@@ -1,7 +1,7 @@
-<div id="settings"><b>Settings <a href="#settings" title="Link to section">🔗</a></b></div>
+<h4 id="settings">Settings <a href="#settings" title="Link to section">🔗</a></h4>
 <ul>
 </ul>
-<div id="toggle"><b>Toggles <a href="#toggle" title="Link to section">🔗</a></b></div>
+<h4 id="toggle">Toggles <a href="#toggle" title="Link to section">🔗</a></h4>
 <ul>
 <li><p>refill stamina when low. - <code>toggle stone</code></p></li>
 <li><p>automatic team builder. - <code>toggle tb</code></p></li>
