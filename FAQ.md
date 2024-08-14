@@ -22,6 +22,9 @@
 <div id="8"><b>What does Safemode do? <a href="#8" title="Link to section">🔗</a></b></div>
 <p>safemode is a setting we'll be continuously working on.<br>- creates a team like a player<br>- it traverses the map like a player<br>- defeats bosses like a player<br>- and more to come.</p>
 <br>
+<div id="99"><b>Why are save files now databases?</b></div>
+<p>as of JP/Global 4.12.0 they added a cache system.<br>cards were no longer fetched using <code>/cards</code> endpoint & fetched from a local database instead.<br>so anytime you updated a card or summoned; the changes were applied using the cache system.</p>
+<br>
 <div id="9"><b>What is "Greatest warrior" boards & why can't i bot without it? <a href="#9" title="Link to section">🔗</a></b></div>
 <p>as of Ver. Z dokkan introduced missions that force new players to complete to unlock more of the game.<br>- Board 0: DB story, growth events<br>- Board 1: story events<br>- Board 2: <br>- Board 3: challenge events, quests, world tournament<br>- Board 4: EZAs<br>- Board 5: Portal of memories, pettan<br>additionally we require any account under rank 250 to complete these missions.<br>(some events e.g. "Surpassing All" may not be available to complete board 4)</p>
 <br>
