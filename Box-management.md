@@ -49,7 +49,7 @@
 <h4 id="reverse">reverse awaken card <a href="#reverse" title="Link to section">🔗</a></h4>
 <code>reverse {card UID}</code>
 <br><br>
-<h4 id="potentialdupes">unlock card's potential nodes (bottom left, top left, bottom left, top right) <a href="#potentialdupes" title="Link to section">🔗</a></h4>
+<h4 id="potentialdupes">unlock card's potential nodes (bottom right, top left, bottom left, top right) <a href="#potentialdupes" title="Link to section">🔗</a></h4>
 <code>potential dupes {card UID}</code>
 <br><br>
 <h4 id="potentialorbs">unlock card's potential orbs <a href="#potentialorbs" title="Link to section">🔗</a></h4>
