@@ -13,10 +13,16 @@
 <p>you can find & copy banner ID's for the <code>summon</code> command using <code>list banners</code></p>
 <br>
 <h4 id="4">How to clear Portal of memories (keys) <a href="#4" title="Link to section">🔗</a></h4>
-<p>you can turn on key usage during stage/EZA run with <code>toggle keys</code><br>then use <code>event list / eza list</code> to display stage IDs that can be used with keys.<br>toggling <code>toggle keys</code> again will turn off key usage.</p>
+<p>you can turn on key usage during stage/EZA run with <code>toggle keys</code><br>then use <code>event list / eza list</code> to display stage IDs that can be used with keys.<br>(this will also work with any Farming command.)<br>toggling <code>toggle keys</code> again will turn off key usage.</p>
 <br>
 <h4 id="5">How to get Card category IDs <a href="#5" title="Link to section">🔗</a></h4>
 <p>you can list out all category IDs in the game with the <code>list cats</code> command.</p>
 <br>
 <h4 id="6">How to clear Super EZA <a href="#6" title="Link to section">🔗</a></h4>
 <p>Super EZA is actually just a new level to regular EZA's.<br>you can find a list of active EZAs using <code>eza list</code> (this also works with keys)<br>find the EZA you want that's highlighted as [SUPER]<br>to run the Super level use <code>eza level {EZA ID} 1 5</code> (1: level, 5: run times)<br>(ensure you have the right team otherwise you won't get the medals from the 5 run missions)</p>
+<br>
+<h4 id="7">How to summon for a specific card</h4>
+<p>By providing the Card ID instead of how many times to summon:<br><code>summon {banner ID} {M/S} {Card ID,Card ID,Card ID...}</code></p>
+<br>
+<h4 id="7">How to Reroll for a specific card</h4>
+<p>By providing the Card ID instead of how many times to reroll:<br><code>reroll {JP/GB} {iOS/Android} {Card ID,Card ID,Card ID...}</code></p>
