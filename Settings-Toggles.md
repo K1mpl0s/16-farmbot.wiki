@@ -1,4 +1,4 @@
-<h4 id="settings">Settings <a href="#settings" title="Link to section">🔗</a></h4>
+<h4 id="settings">Settings</h4>
 <ul>
 <li><p>Set the bot's text color. - <code>settings color {text type} {color}</code></p></li>
 <b>List of types:</b>
@@ -43,7 +43,8 @@
 <p><code>loot</code> (route with the most loot)</p>
 <li><p>Enable creation of TUR icons for GUIs. (more memory) - <code>settings turicons</code></p></li>
 </ul>
-<h4 id="toggle">Toggles <a href="#toggle" title="Link to section">🔗</a></h4>
+<hr>
+<h4 id="toggle">Toggles</h4>
 <ul>
 <li><p>refill stamina when low. - <code>toggle stone</code></p></li>
 <li><p>automatic team builder. - <code>toggle tb</code></p></li>
