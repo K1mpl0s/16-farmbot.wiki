@@ -18,6 +18,9 @@
 <h4 id="5">How to get Card category IDs</h4>
 <p>you can list out all category IDs in the game with the <code>list cats</code> command.</p>
 <br>
+<h4 id="6">How to clear All-star EZA to Level 999</h4>
+<p><code>eza exact 78 1 999</code><br>this command will run EZA 78 (All-star) from level 1 to level 999<br>it'll skip the levels you've already completed.</p>
+<br>
 <h4 id="6">How to clear Super EZA</h4>
 <p>Super EZA is actually just a new level to regular EZA's.<br>you can find a list of active EZAs using <code>eza list</code> (this also works with keys)<br>find the EZA you want that's highlighted as [SUPER]<br>to run the Super level use <code>eza level {EZA ID} 1 5</code> (1: level, 5: run times)<br>(ensure you have the right team otherwise you won't get the medals from the 5 run missions)</p>
 <br>

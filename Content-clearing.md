@@ -47,7 +47,7 @@
 <code>omega</code>
 <br><br>
 <h4 id="run">run specific set of stages</h4>
-<code>run</code>
+<code>run {option}</code>
 <br><br>
 <h4 id="clash">clear clash</h4>
 <code>clash</code>

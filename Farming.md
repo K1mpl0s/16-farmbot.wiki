@@ -66,7 +66,7 @@
 <code>farm fpkais</code>
 <br>
 <hr>
-<h4 id="missions">complete specific set of missions <a href="#missions" title="Link to section">🔗</a></h4>
+<h4 id="missions">complete specific set of missions (python)</h4>
 <p><code>missions {option}</code></p>
 <p><code>missions 1</code> - Nimbus medals. (subject to change)</p>
 <p><code>missions 2</code> - Legends: Goku. (subject to change)</p>
@@ -77,6 +77,18 @@
 <p><code>missions 7</code> - Cell max. (subject to change)</p>
 <p><code>missions 8</code> - Dragonball History. (subject to change)</p>
 <p><code>missions 12</code> - Epic battles. (subject to change)</p>
+<p><code>missions 13</code> - 8th anni event (subject to change)</p>
+<p><code>missions 14</code> - Trunks WWC. (subject to change)</p>
+<p><code>missions 15</code> - Magnificent battles. (subject to change)</p>
+<p><code>missions 16</code> - Memorable battles. (subject to change)</p>
+<p><code>missions 17</code> - Shadow dragons. (subject to change)</p>
+<p><code>missions 18</code> - Broly WWC. (subject to change)</p>
+<p><code>missions 19</code> - Legends: Frieza. (subject to change)</p>
+<p><code>missions 20</code> - Super battle road. (subject to change)</p>
+<p><code>missions 21</code> - Extreme super battle road. (subject to change)</p>
+<hr>
+<h4 id="missions">complete specific set of missions (C#)</h4>
+<p><code>missions {option}</code></p>
 <hr>
 <h4 id="f2p">farm Free-to-play cards to max <a href="#f2p" title="Link to section">🔗</a></h4>
 <code>f2p {card ID}</code>
